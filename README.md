@@ -272,6 +272,7 @@ Observability, prompt management, testing, and cost control for LLM systems.
 | [promptlab](https://github.com/naveenkumarbaskaran/promptlab) | Git for prompts — version, diff, A/B test | Python, CLI, YAML | `pip install promptlab-ai` |
 | [consync](https://github.com/naveenkumarbaskaran/consync) | Sync constants between spreadsheets and code | Python, Google Sheets API | `pip install consync` |
 | [agent-diff](https://github.com/naveenkumarbaskaran/agent-diff) | PR reviewer for AI-generated code | Python, GitHub API, LLM | `pip install agent-diff` |
+| [agent-qa](https://github.com/vostride/agent-qa) | Natural-language web/mobile tests with persistent memory and self-healing | TypeScript, MCP, Playwright, Appium | `npm install -D agent-qa` |
 | [pytest-agents](https://github.com/naveenkumarbaskaran/pytest-agents) | Pytest plugin for testing AI agents | Python, pytest, LLM eval | `pip install pytest-agents` |
 | [PromptForge](https://github.com/naveenkumarbaskaran/PromptForge) | Enterprise prompt engineering toolkit | Python, LLM, versioning | `pip install promptforge-ai` |
 | [claude-hooks-hub](https://github.com/naveenkumarbaskaran/claude-hooks-hub) | Installable Claude Code hooks | Shell, Python, Claude Code | see repo |
