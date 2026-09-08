@@ -255,6 +255,7 @@ Orchestration frameworks, protocol bridges, and swarm systems.
 | [A2A-Kit](https://github.com/naveenkumarbaskaran/A2A-Kit) | A2A protocol toolkit | Python, A2A protocol | `pip install a2a-kit` |
 | [agent-gateway](https://github.com/naveenkumarbaskaran/agent-gateway) | Universal protocol gateway (A2A, MCP, OpenAI, REST) | Python, FastAPI, multi-protocol | `pip install agent-gateway-ai` |
 | [NeuralHive](https://github.com/naveenkumarbaskaran/NeuralHive) | Multi-agent orchestration (supervisor, swarm, router) | Python, LangGraph, LLM | `pip install neuralhive` |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Local-first desktop workspace that coordinates specialist agents through one chat | TypeScript, Electron, multi-agent | `git clone https://github.com/Orkas-AI/Orkas && cd Orkas && ./run.sh` |
 | [SwarmLab](https://github.com/naveenkumarbaskaran/SwarmLab) | Swarm intelligence simulation framework | Python, asyncio, LLM | `pip install swarmlab-ai` |
 | [hive](https://github.com/naveenkumarbaskaran/hive) | 13-phase AI development lifecycle agent crew | Python, CrewAI, LangGraph | `pip install hive-agents` |
 
